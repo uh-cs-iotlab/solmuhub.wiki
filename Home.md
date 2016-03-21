@@ -1,1 +1,0 @@
-This is the wiki of node-iothub. You can find a startup guide [here](https://github.com/uh-cs-iotlab/node-iothub/wiki/Getting-started).
